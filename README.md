@@ -34,8 +34,9 @@ Spring Boot로 API를 만들고, Vue로 화면을 붙이고, Docker와 Kubernete
 <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
 <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white"/>
 
-**Data**<br>
+**Data · AI**<br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
 <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white"/>
 <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
@@ -47,6 +48,7 @@ Spring Boot로 API를 만들고, Vue로 화면을 붙이고, Docker와 Kubernete
 | 프로젝트 | 설명 | 기술 |
 |---|---|---|
 | [**GPU 클라우드 가격 대시보드**](https://github.com/syaskal/gpu-price-dashboard)<br>7주 · 5명 팀 프로젝트 | 사업자별 GPU 가격을 USD/GPU-hour로 맞춰 비교하고 원가와 권장 판매가를 계산하는 서비스. **백엔드 담당**: 가격 집계 API, 원가 계산, 환율 연동, JWT 로그인 | Java 21, Spring Boot, PostgreSQL, Flyway, Spring Security |
+| [**KV cache 기술 다관점 평가 Agent**](https://github.com/syaskal/kv-cache-eval-agent)<br>6명 팀 프로젝트 | 두 KV cache 최적화 기술을 TRL·시장·이해관계자·도메인 관점에서 비교하는 보고서를 만드는 Agentic RAG. **웹 검색 도구, 시장·TRL 평가 담당**: 고정 출처 ID, "서로 다른 출처 2개" TRL 규칙 | Python, LangGraph, OpenAI, Tavily, pytest |
 | [**주문 관리 API · CI/CD**](https://github.com/syaskal/myfirst-api-server) | 주문·결제·배송 REST API를 Jenkins로 빌드해 Harbor에 올리고, Kustomize로 Kubernetes dev/prod 환경에 배포 | Java 21, Spring Boot, JPA, Jenkins, Docker, Kubernetes |
 | [**PokéDex**](https://github.com/syaskal/pocketmon-dex-main) | PokeAPI 기반 포켓몬 도감. composable과 Pinia로 로직과 UI를 분리하고 라우터 가드로 로그인 처리 | Vue 3, Pinia, Vue Router, axios |
 | [**세계 날씨 대시보드**](https://github.com/syaskal/vue-weather-dashboard) | OpenWeatherMap 도시 자동완성 검색과 날씨 대시보드. 목업부터 스토어 적용까지 단계별로 발전 | Vue 3, Pinia, Element Plus |
@@ -61,6 +63,7 @@ Spring Boot로 API를 만들고, Vue로 화면을 붙이고, Docker와 Kubernete
 | 2026.07 ~ 08 | Vue 3 Composition API, Vue Router, Pinia | [날씨 대시보드](https://github.com/syaskal/vue-weather-dashboard), [PokéDex](https://github.com/syaskal/pocketmon-dex-main) |
 | 2026.08 | Python 비동기 API 수집, 데이터 검증, 테스트 | 비공개 |
 | 2026.08 | Java 컬렉션·제네릭·람다·스트림·리플렉션, 디자인 패턴 | [Java 학습 저장소](https://github.com/syaskal/java-spring-study) |
+| 2026.09 ~ 10 | 팀 프로젝트: LangGraph 멀티 에이전트, Agentic RAG, 웹 검색 도구, LLM 출력 검증 | [KV cache 평가 Agent](https://github.com/syaskal/kv-cache-eval-agent) |
 | 2026.10 | Spring Boot, Docker, Jenkins CI/CD, Kubernetes 배포 | [주문 관리 API](https://github.com/syaskal/myfirst-api-server) |
 | 2026.11 ~ 12 | 7주 팀 프로젝트: PostgreSQL·Flyway, Spring Security(JWT), 외부 API 연동, 실제 데이터 검증 | [GPU 가격 대시보드](https://github.com/syaskal/gpu-price-dashboard) |
 

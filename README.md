@@ -45,7 +45,6 @@ SKALA 과정(2026.07 ~)에서 웹 기초부터 백엔드, 프론트엔드, 데�
 | [**주문 관리 API · CI/CD**](https://github.com/syaskal/myfirst-api-server) | 주문·결제·배송 REST API를 Jenkins로 빌드해 Harbor에 올리고, Kustomize로 Kubernetes dev/prod 환경에 배포 | Java 21, Spring Boot, JPA, Jenkins, Docker, Kubernetes |
 | [**PokéDex**](https://github.com/syaskal/pocketmon-dex-main) | PokeAPI 기반 포켓몬 도감. composable과 Pinia로 로직과 UI를 분리하고 라우터 가드로 로그인 처리 | Vue 3, Pinia, Vue Router, axios |
 | [**세계 날씨 대시보드**](https://github.com/syaskal/skala-vue) | OpenWeatherMap 도시 자동완성 검색과 날씨 대시보드. 목업부터 스토어 적용까지 단계별로 발전 | Vue 3, Pinia, Element Plus |
-| [**비동기 데이터 수집 파이프라인**](https://github.com/syaskal/260806data-pipeline) | 공개 API 3곳을 동시에 수집해 Pydantic으로 검증하고 CSV·Parquet 저장 성능 비교 | Python, asyncio, httpx, Pydantic, pandas |
 
 <br>
 
@@ -55,7 +54,7 @@ SKALA 과정(2026.07 ~)에서 웹 기초부터 백엔드, 프론트엔드, 데�
 |---|---|---|
 | 2026.07 | HTML·CSS·Vanilla JS (소개 페이지, TodoList, 중고차 CRUD) | 비공개 |
 | 2026.07 ~ 08 | Vue 3 Composition API, Vue Router, Pinia | [skala-vue](https://github.com/syaskal/skala-vue), [pocketmon-dex-main](https://github.com/syaskal/pocketmon-dex-main) |
-| 2026.08 | Python 비동기 API 수집, 데이터 검증, 테스트 | [260806data-pipeline](https://github.com/syaskal/260806data-pipeline) |
+| 2026.08 | Python 비동기 API 수집, 데이터 검증, 테스트 | 비공개 |
 | 2026.08 | Java 컬렉션·제네릭·람다·스트림·리플렉션, 디자인 패턴 | [SKALA-JAVA-SPRINGBOOT](https://github.com/syaskal/SKALA-JAVA-SPRINGBOOT) |
 | 2026.10 | Spring Boot, Docker, Jenkins CI/CD, Kubernetes 배포 | [myfirst-api-server](https://github.com/syaskal/myfirst-api-server) |
 

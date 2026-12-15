@@ -49,7 +49,7 @@ Spring Boot로 API를 만들고, Vue로 화면을 붙이고, Docker와 Kubernete
 | [**GPU 클라우드 가격 대시보드**](https://github.com/syaskal/gpu-price-dashboard)<br>7주 · 5명 팀 프로젝트 | 사업자별 GPU 가격을 USD/GPU-hour로 맞춰 비교하고 원가와 권장 판매가를 계산하는 서비스. **백엔드 담당**: 가격 집계 API, 원가 계산, 환율 연동, JWT 로그인 | Java 21, Spring Boot, PostgreSQL, Flyway, Spring Security |
 | [**주문 관리 API · CI/CD**](https://github.com/syaskal/myfirst-api-server) | 주문·결제·배송 REST API를 Jenkins로 빌드해 Harbor에 올리고, Kustomize로 Kubernetes dev/prod 환경에 배포 | Java 21, Spring Boot, JPA, Jenkins, Docker, Kubernetes |
 | [**PokéDex**](https://github.com/syaskal/pocketmon-dex-main) | PokeAPI 기반 포켓몬 도감. composable과 Pinia로 로직과 UI를 분리하고 라우터 가드로 로그인 처리 | Vue 3, Pinia, Vue Router, axios |
-| [**세계 날씨 대시보드**](https://github.com/syaskal/skala-vue) | OpenWeatherMap 도시 자동완성 검색과 날씨 대시보드. 목업부터 스토어 적용까지 단계별로 발전 | Vue 3, Pinia, Element Plus |
+| [**세계 날씨 대시보드**](https://github.com/syaskal/vue-weather-dashboard) | OpenWeatherMap 도시 자동완성 검색과 날씨 대시보드. 목업부터 스토어 적용까지 단계별로 발전 | Vue 3, Pinia, Element Plus |
 
 <br>
 
@@ -58,9 +58,9 @@ Spring Boot로 API를 만들고, Vue로 화면을 붙이고, Docker와 Kubernete
 | 시기 | 배운 것 | 저장소 |
 |---|---|---|
 | 2026.07 | HTML·CSS·Vanilla JS (소개 페이지, TodoList, 중고차 CRUD) | 비공개 |
-| 2026.07 ~ 08 | Vue 3 Composition API, Vue Router, Pinia | [날씨 대시보드](https://github.com/syaskal/skala-vue), [PokéDex](https://github.com/syaskal/pocketmon-dex-main) |
+| 2026.07 ~ 08 | Vue 3 Composition API, Vue Router, Pinia | [날씨 대시보드](https://github.com/syaskal/vue-weather-dashboard), [PokéDex](https://github.com/syaskal/pocketmon-dex-main) |
 | 2026.08 | Python 비동기 API 수집, 데이터 검증, 테스트 | 비공개 |
-| 2026.08 | Java 컬렉션·제네릭·람다·스트림·리플렉션, 디자인 패턴 | [Java 학습 저장소](https://github.com/syaskal/SKALA-JAVA-SPRINGBOOT) |
+| 2026.08 | Java 컬렉션·제네릭·람다·스트림·리플렉션, 디자인 패턴 | [Java 학습 저장소](https://github.com/syaskal/java-spring-study) |
 | 2026.10 | Spring Boot, Docker, Jenkins CI/CD, Kubernetes 배포 | [주문 관리 API](https://github.com/syaskal/myfirst-api-server) |
 | 2026.11 ~ 12 | 7주 팀 프로젝트: PostgreSQL·Flyway, Spring Security(JWT), 외부 API 연동, 실제 데이터 검증 | [GPU 가격 대시보드](https://github.com/syaskal/gpu-price-dashboard) |
 
